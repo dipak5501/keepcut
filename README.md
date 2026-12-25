@@ -137,7 +137,7 @@ Regenerate README screenshots with `SCREENSHOTS=1 npx playwright test screenshot
 
 `npm run build` outputs a fully static site in `dist/` with relative asset paths and hash routing, so it works from any sub-path with no server configuration.
 
-- **GitHub Pages:** the included [`deploy-pages.yml`](.github/workflows/deploy-pages.yml) workflow builds and publishes on every push to `main`. Enable it under _Settings → Pages → Source: GitHub Actions_.
+- **GitHub Pages:** the included [`deploy-pages.yml`](.github/workflows/deploy-pages.yml) workflow builds on every push to `main`. To publish those builds, enable Pages under _Settings → Pages → Source: GitHub Actions_.
 - **Netlify / Vercel / Cloudflare Pages / any static host:** build command `npm run build`, output directory `dist`.
 
 The Content Security Policy is injected as a `<meta>` tag at build time. If your host lets you set headers, you can additionally send it as an HTTP header (plus `frame-ancestors 'none'`, which meta tags can't express).
